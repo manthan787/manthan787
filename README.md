@@ -4,19 +4,11 @@ Engineer at Stripe, previously AWS. Outside work I play jazz piano and build too
 
 <br>
 
-<a href="https://manthan.io/shed/">
-  <img src="https://manthan.io/shed/assets/hero.png" alt="Shed: a track with marked sections, a cycle region and the waveform" width="100%">
-</a>
-
-**[Shed](https://github.com/manthan787/shed)** is a practice and transcription workbench for musicians. Slow a recording down without changing its pitch, loop a phrase, mark the form, see the notes in a spectrogram, and play along on MIDI or mic to get a score in all 12 keys. Built with Rust and Tauri, for Mac, Windows and Linux.
-[Download](https://github.com/manthan787/shed/releases/latest) · [Website](https://manthan.io/shed/)
-
-<br>
-
 #### Building now
 
 | | |
 |---|---|
+| **[Shed](https://github.com/manthan787/shed)** | A practice and transcription workbench for musicians: slow a recording down, loop and mark sections, see the notes, and practice in all 12 keys. Rust and Tauri. |
 | **[RunbookAI](https://github.com/Runbook-Agent/RunbookAI)** | An open-source agent that investigates production incidents. It works from hypotheses, reads your runbooks and asks before acting. Born from too many on-call shifts. |
 | **[AnyCode](https://github.com/manthan787/anycode)** | Start coding agents in the cloud from Slack, Telegram or any other chat app. |
 | **[TapeDeck](https://github.com/manthan787/tapedeck)** | A 4-track studio that fits inside your terminal. |
